@@ -2,7 +2,7 @@
 
 ### Состав участников:
 - Журавлёв Р.А. ([Zixell](github.com/Zixell))
-- Мартынов М.А. ([PaLLadiy46](github.com/PaLLadiy46))
+- Мартынов М.А. ([Sindicat](github.com/Sindicat))
 
 ### Пользователи и сценарии использования:
 ##### Пользователь 
@@ -32,3 +32,4 @@
 
 ### Архитектура:
 Архитектурным решение было использование шаблона проектирования MVC (Model-View-Controller)
+![Architecture](https://pp.userapi.com/c830709/v830709106/ad125/GepN1QXpu9U.jpg)
